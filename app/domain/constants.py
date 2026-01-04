@@ -1,0 +1,3 @@
+BULLET_CHAR = "•"
+
+
