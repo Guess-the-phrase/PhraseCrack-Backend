@@ -1,0 +1,3 @@
+"""PhraseCrack backend application package."""
+
+
